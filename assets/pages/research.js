@@ -39,6 +39,22 @@
       .replace(/\[2\]/g, presentationNoteSymbols["[2]"]);
   }
 
+  /* ─── Shared list ordering ───────────────────────────────────────
+     Sort by numeric sort_order DESCENDING for display (largest value
+     at the top, smallest at the bottom). Items with no sort_order
+     (missing/null) are treated as +Infinity and go to the TOP.
+     Ties keep their original relative JSON order (stable sort). */
+  function sortOrderValue(item) {
+    var v = item && item.sort_order;
+    return typeof v === "number" && isFinite(v) ? v : Infinity;
+  }
+  function compareSortOrder(a, b) {
+    var va = sortOrderValue(a),
+      vb = sortOrderValue(b);
+    if (va === vb) return 0;
+    return va < vb ? 1 : -1;
+  }
+
   function init() {
     var app = document.getElementById("app");
     if (!app) return;
@@ -80,18 +96,10 @@
             else if (item.category === "works_in_progress") wip.push(item);
             else if (item.category === "presentation_only") pres.push(item);
           }
-          pubs.sort(function (a, b) {
-            return (b.sort_order || 0) - (a.sort_order || 0);
-          });
-          wds.sort(function (a, b) {
-            return (b.sort_order || 0) - (a.sort_order || 0);
-          });
-          wip.sort(function (a, b) {
-            return (b.sort_order || 0) - (a.sort_order || 0);
-          });
-          pres.sort(function (a, b) {
-            return (b.sort_order || 0) - (a.sort_order || 0);
-          });
+          pubs.sort(compareSortOrder);
+          wds.sort(compareSortOrder);
+          wip.sort(compareSortOrder);
+          pres.sort(compareSortOrder);
           if (pubs.length > 0) {
             var ps;
             if (cfg.research.collapsibleSections) {
@@ -426,8 +434,9 @@
     var table = document.createElement("div");
     table.className = "presentation-table";
     var i, item, row, topRow, dateSpan, venueSpan, locSpan, notesLine;
-    for (i = 0; i < items.length; i++) {
-      item = items[i];
+    var ordered = items.slice().sort(compareSortOrder);
+    for (i = 0; i < ordered.length; i++) {
+      item = ordered[i];
       row = document.createElement("div");
       row.className = "presentation-row";
       // Top row: MM-YYYY | venue | location
@@ -474,8 +483,9 @@
     var table = document.createElement("div");
     table.className = "talk-table";
     var i, item, row, dateSpan, venueSpan;
-    for (i = 0; i < items.length; i++) {
-      item = items[i];
+    var ordered = items.slice().sort(compareSortOrder);
+    for (i = 0; i < ordered.length; i++) {
+      item = ordered[i];
       row = document.createElement("div");
       row.className = "talk-row";
       // Top line: MM-YYYY | venue

@@ -5,7 +5,7 @@
     "authors": "[FA]Eric B. Zhou, Dokyun Lee, Gordon Burtch, Daniel Rock, Prasanna Tambe",
     "status": "Preparing for submission",
     "notes": "[b]Workshop on Information Systems and Economics (WISE) 2025 Best Student Paper runner-up[/b]",
-    "sort_order": 1,
+    "sort_order": 3,
     "invited_talks": [
       {
         "month": "Nov.",
@@ -111,7 +111,7 @@
     "title": "Who Expands the Human Creative Frontier with Generative AI?",
     "authors": "[FA]Eric B. Zhou, Dokyun Lee, Bin Gu",
     "status": "Published in [i]Science Advances[/i] (September 2025)",
-    "sort_order": 3,
+    "sort_order": 2,
     "invited_talks": [
       {
         "month": "Jul.",
@@ -176,7 +176,7 @@
     "title": "Generative Artificial Intelligence, Human Creativity, and Art",
     "authors": "[FA]Eric B. Zhou, Dokyun Lee",
     "status": "Published in [i]Proceedings of the National Academy of Sciences Nexus[/i] (March 2024)",
-    "sort_order": 4,
+    "sort_order": 1,
     "invited_talks": [
       {
         "month": "Apr.",
@@ -224,7 +224,7 @@
     "conference_workshop_presentations": [],
     "notes": "",
     "links": [],
-    "sort_order": 3
+    "sort_order": 7
   },
   {
     "category": "works_in_progress",
@@ -235,7 +235,7 @@
     "conference_workshop_presentations": [],
     "notes": "Invited textbook chapter",
     "links": [],
-    "sort_order": 3
+    "sort_order": 6
   },
   {
     "category": "works_in_progress",
@@ -246,7 +246,7 @@
     "conference_workshop_presentations": [],
     "notes": "",
     "links": [],
-    "sort_order": 2
+    "sort_order": 3
   },
   {
     "category": "works_in_progress",
@@ -257,7 +257,7 @@
     "conference_workshop_presentations": [],
     "notes": "",
     "links": [],
-    "sort_order": 3
+    "sort_order": 5
   },
   {
     "category": "works_in_progress",
@@ -268,7 +268,7 @@
     "conference_workshop_presentations": [],
     "notes": "",
     "links": [],
-    "sort_order": 2
+    "sort_order": 4
   },
   {
     "category": "works_in_progress",
@@ -279,7 +279,7 @@
     "conference_workshop_presentations": [],
     "notes": "",
     "links": [],
-    "sort_order": 1
+    "sort_order": 2
   },
   {
     "category": "works_in_progress",
@@ -315,6 +315,6 @@
         "venue": "OpenAI (virtual)"
       }
     ],
-    "sort_order": 2
+    "sort_order": 4
   }
 ]

@@ -14,6 +14,7 @@ import json
 import re
 import sys
 import webbrowser
+from datetime import datetime
 from pathlib import Path
 
 import yaml
@@ -429,12 +430,10 @@ def build_sections(data: dict, note_map: dict = None) -> list[dict]:
             sections.append({"type": "sub_heading", "title": label})
 
             def sort_key(entry):
-                if "sort_order" in entry:
-                    return -entry["sort_order"]
-                year = extract_year(entry.get("status", ""))
-                if year is None:
-                    year = extract_year(entry.get("title", ""))
-                return year if year else 0
+                so = entry.get("sort_order")
+                if isinstance(so, (int, float)) and not isinstance(so, bool):
+                    return float(so)
+                return float("inf")  # missing/non-numeric → top (matches research.js compareSortOrder)
 
             entries = sorted(entries, key=sort_key, reverse=True)
 
@@ -847,6 +846,13 @@ def render_cv(data: dict, style: dict) -> str:
     # Extract personal data for template
     personal_section = next((s for s in all_sections if s["type"] == "personal"), None)
     context["personal"] = personal_section["data"] if personal_section else None
+
+    # Generation-date version line, appended to the header notes so it
+    # renders directly below the "U.S. Citizen" line (e.g. "Version: 14 October, 2026")
+    if personal_section:
+        personal_section["data"]["notes"].append(
+            f"Version: {datetime.now().strftime('%B %Y')}"
+        )
     context["name"] = (
         personal_section["data"]["full_name"] if personal_section else "CV"
     )
