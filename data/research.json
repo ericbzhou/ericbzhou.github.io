@@ -216,8 +216,8 @@
     ]
   },
   {
-    "category": "works_in_progress",
-    "title": "The Value of an Artist's Name in Generative AI Prompts",
+    "category": "working_drafts",
+    "title": "The Value of an Artist's Name in Generative AI",
     "authors": "[CF]Eric B. Zhou, [CF]Moritz von Zahn, Chung-Yeh Yang, Dokyun Lee",
     "status": "Analysis",
     "invited_talks": [],
@@ -252,7 +252,7 @@
     "category": "works_in_progress",
     "title": "Copyright, Originality, and Generative AI",
     "authors": "Eric B. Zhou",
-    "status": "Data preparation",
+    "status": "Data exploration",
     "invited_talks": [],
     "conference_workshop_presentations": [],
     "notes": "",
@@ -263,7 +263,7 @@
     "category": "works_in_progress",
     "title": "The Creative Economy Under Permissive Versus Prohibitive AI Governance Regimes",
     "authors": "Eric B. Zhou",
-    "status": "Data preparation",
+    "status": "Data exploration",
     "invited_talks": [],
     "conference_workshop_presentations": [],
     "notes": "",
@@ -285,7 +285,7 @@
     "category": "works_in_progress",
     "title": "[REBOOT] Economic Value of Image-Based Seller Quality Signals",
     "authors": "Avery Chen, Eric B. Zhou, Yingkang Xie",
-    "status": "Exploration",
+    "status": "Data exploration",
     "conference_workshop_presentations": [],
     "sort_order": 1
   },
@@ -316,5 +316,18 @@
       }
     ],
     "sort_order": 4
+  },
+  {
+    "category": "presentation_only",
+    "title": "Towards the Sustainability of the Creative Economy",
+    "authors": "Eric B. Zhou",
+    "invited_talks": [
+      {
+        "month": "Oct.",
+        "year": "2026",
+        "venue": "INFORMS Annual Meeting"
+      }
+    ],
+    "sort_order": 2
   }
 ]
