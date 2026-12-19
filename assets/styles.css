@@ -54,7 +54,7 @@
     --spacing-xxl: 3rem;
 
     /* Sizing */
-    --max-width: 960px;
+    --max-width: 1120px;
     --nav-height: 60px;
     --photo-size: 180px;
 
@@ -117,7 +117,7 @@ body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     /* Horizontal margins: viewport-relative for center-condensed content */
-    padding: 0 clamp(0.5rem, 4.5vw, 2.5rem);
+    padding: 0 clamp(0.75rem, 3vw, 1.75rem);
 }
 
 a {
@@ -2103,4 +2103,11 @@ details.accordion summary {
         padding-left: var(--spacing-md);
         padding-right: var(--spacing-md);
     }
+}
+
+/* Readability cap: constrain prose paragraph line length (~75 characters) */
+.bio-section p,
+.research-statement p,
+.teaching-philosophy p {
+    max-width: 75ch;
 }
