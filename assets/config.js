@@ -85,7 +85,7 @@ window.SITE_CONFIG = {
 
   // CV page
   cv: {
-    cvHtmlPath: 'cv/cv.html'
+    cvHtmlPath: 'cv/cv_generated.html'
   },
 
   // SEO

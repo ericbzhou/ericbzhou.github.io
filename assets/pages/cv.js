@@ -42,7 +42,7 @@
       cvContainer.style.marginBottom = 'var(--spacing-lg)';
 
       var iframe = document.createElement('iframe');
-      iframe.src = 'assets/cv/cv.html';
+      iframe.src = (cfg.cv && cfg.cv.cvHtmlPath) || 'cv/cv_generated.html';
       iframe.title = 'Curriculum Vitae';
       iframe.style.width = '100%';
       iframe.style.minHeight = '80vh';
