@@ -70,17 +70,7 @@ window.SITE_CONFIG = {
   // Teaching page
   teaching: {
     dataFile: 'data/teaching.json',
-    showTestimonials: true,
-    philosophy: [
-      'Recognizing the transformative impacts and inherent risks of AI, I formulate my teaching philosophy around equipping society to leverage AI responsibly and revealing its potential to augment human capabilities while accounting for its unintended consequences. Many institutions have already incorporated AI in their operations, from internal LLMs to RAG or agentic systems. Thus, there is a pressing need to train future generations of students how to navigate new workplace and societal norms.',
-      'I am committed to cultivating critical thinking and adaptability in the generative AI era, preparing students to have the technical skills and ethical awareness to be competitive in today\'s job market. This includes complementing course concepts with tailored tutorials on advanced prompting techniques, understanding hallucinations and privacy concerns, and emphasizing that learning outcomes are driven by self while AI can only serve as a tool to provide efficient, personalized learning experiences.'
-    ],
-    interests: [
-      'AI, Society, and the Human Experience',
-      'The Ethics of AI and Technology',
-      'Foundations of Generative AI',
-      'Applied Deep Learning'
-    ]
+    showTestimonials: true
   },
 
   // CV page
