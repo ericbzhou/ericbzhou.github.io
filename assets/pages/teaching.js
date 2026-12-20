@@ -22,45 +22,47 @@
       if (!profileData) return;
       app.appendChild(renderer.renderProfile(cfg.profile, profileData));
 
-      // 3. Teaching Philosophy
-      var philosophy = cfg.teaching.philosophy || [];
-      if (philosophy.length > 0) {
-        var philSection = document.createElement('section');
-        philSection.className = 'teaching-philosophy';
-        philSection.appendChild(renderer.renderSectionHeading('Teaching Philosophy'));
-        var p;
-        for (p = 0; p < philosophy.length; p++) {
-          var pEl = document.createElement('p');
-          pEl.innerHTML = philosophy[p];
-          philSection.appendChild(pEl);
-        }
-        app.appendChild(philSection);
-      }
-
-      // 4. Teaching Interests
-      var interests = cfg.teaching.interests || [];
-      if (interests.length > 0) {
-        var interestsSection = document.createElement('section');
-        interestsSection.className = 'teaching-interests';
-        interestsSection.appendChild(renderer.renderSectionHeading('Teaching Interests'));
-        var ul = document.createElement('ul');
-        var ik;
-        for (ik = 0; ik < interests.length; ik++) {
-          var li = document.createElement('li');
-          li.textContent = interests[ik];
-          ul.appendChild(li);
-        }
-        interestsSection.appendChild(ul);
-        app.appendChild(interestsSection);
-      }
-
-      // 5. Courses
+      // 3-5. Teaching Philosophy, Interests, Courses (single fetch of teaching.json)
       renderer.fetchJSON('data/teaching.json').then(function(teachingData) {
-        if (teachingData && teachingData.length > 0) {
+        // 3. Teaching Philosophy
+        var philosophy = (teachingData && teachingData.philosophy) || [];
+        if (philosophy.length > 0) {
+          var philSection = document.createElement('section');
+          philSection.className = 'teaching-philosophy';
+          philSection.appendChild(renderer.renderSectionHeading('Teaching Philosophy'));
+          var p;
+          for (p = 0; p < philosophy.length; p++) {
+            var pEl = document.createElement('p');
+            pEl.innerHTML = philosophy[p];
+            philSection.appendChild(pEl);
+          }
+          app.appendChild(philSection);
+        }
+
+        // 4. Teaching Interests
+        var interests = (teachingData && teachingData.interests) || [];
+        if (interests.length > 0) {
+          var interestsSection = document.createElement('section');
+          interestsSection.className = 'teaching-interests';
+          interestsSection.appendChild(renderer.renderSectionHeading('Teaching Interests'));
+          var ul = document.createElement('ul');
+          var ik;
+          for (ik = 0; ik < interests.length; ik++) {
+            var li = document.createElement('li');
+            li.textContent = interests[ik];
+            ul.appendChild(li);
+          }
+          interestsSection.appendChild(ul);
+          app.appendChild(interestsSection);
+        }
+
+        // 5. Courses
+        var courses = (teachingData && teachingData.courses) || [];
+        if (courses.length > 0) {
           var coursesSection = document.createElement('section');
           coursesSection.className = 'courses-section';
           coursesSection.appendChild(renderer.renderSectionHeading('Courses'));
-          coursesSection.appendChild(renderCourses(teachingData));
+          coursesSection.appendChild(renderCourses(courses));
           app.appendChild(coursesSection);
         }
 

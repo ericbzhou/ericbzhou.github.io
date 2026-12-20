@@ -1,18 +1,30 @@
-[
-  {
-    "semester": "Spring",
-    "year": "2025",
-    "course": "IS223: Introduction to Information Systems",
-    "role": "Lead Instructor",
-    "rating": "4.64/5 (44 out of 54 respondents)",
-    "notes": ""
-  },
-  {
-    "semester": "Spring",
-    "year": "2022",
-    "course": "DAT 500W: A/B Testing in Business",
-    "role": "Head Teaching Assistant",
-    "rating": "",
-    "notes": ""
-  }
-]
+{
+  "philosophy": [
+    "Recognizing the transformative impacts and inherent risks of AI, I formulate my teaching philosophy around equipping students to build and evaluate generative systems with technical rigor while accounting for their unintended consequences on the health of  institutions that govern society — markets, regulators, and governments — which have already adopted generative technologies without the measurement infrastructure needed to assess them. Thus, there is a pressing need to train students to construct that infrastructure themselves: to move from debating the societal effects of AI to identifying and estimating them.",
+    "I am committed to fostering an inclusive, hands-on, project-based environment in which students engage directly with real-world problems. I teach students to combine fundamental theory and quantitative skills with modern measurement techniques, including deep learning, large language models, and multimodal feature extraction over unstructured data, so that they can operationalize questions about AI into tangible analyses."
+  ],
+  "interests": [
+    "AI, Society, and the Human Experience",
+    "The Ethics of AI and Technology",
+    "Foundations of Generative AI",
+    "Applied Deep Learning"
+  ],
+  "courses": [
+    {
+      "semester": "Spring",
+      "year": "2025",
+      "course": "IS223: Introduction to Information Systems",
+      "role": "Lead Instructor",
+      "rating": "4.64/5 (44 out of 54 respondents)",
+      "notes": ""
+    },
+    {
+      "semester": "Spring",
+      "year": "2022",
+      "course": "DAT 500W: A/B Testing in Business",
+      "role": "Head Teaching Assistant",
+      "rating": "",
+      "notes": ""
+    }
+  ]
+}
