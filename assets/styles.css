@@ -117,7 +117,7 @@ body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     /* Horizontal margins: viewport-relative for center-condensed content */
-    padding: 0 clamp(0.75rem, 3vw, 1.75rem);
+    padding: 0 clamp(0.5rem, 4.5vw, 2.5rem);
 }
 
 a {
